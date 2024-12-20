@@ -27,5 +27,21 @@ Q4: What is the standard room pricing?
 Q5: How many dependants are there in each booking? 
 
 
+![image](https://github.com/user-attachments/assets/a7bf7576-ad3b-4f59-88e0-e69116acfdd0)
+![image](https://github.com/user-attachments/assets/3bbaaf1e-6e1f-4009-bbba-0760b8f51696)
+
+Why NoSQL?
+NoSql simplifies data models to improve generalizability.
+They are stored in simple forms that are easier to understand compared to SQL databases.
+NoSql databases are more scalable compared to relational databases.
+We use NoSql, enables us to input many data as we do not have to worry about memory size because the system is centralized (data is stored efficiently, does not take away the performance of the system).
+
+![image](https://github.com/user-attachments/assets/d7269ab4-5a77-40ae-852e-667819419f65)
+
+![image](https://github.com/user-attachments/assets/22bf7106-7d7d-428e-bf45-e6b91318a3b6)
+![image](https://github.com/user-attachments/assets/896f6107-dc33-4010-ad0d-25ed839015f0)
+![image](https://github.com/user-attachments/assets/cbedd792-8ab4-4321-bab0-0732a8a8cdcd)
+
+
 
  
